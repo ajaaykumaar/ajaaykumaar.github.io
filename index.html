@@ -56,6 +56,17 @@
   .term pre{padding:18px 20px;line-height:1.75;color:#c8d1e3;white-space:pre-wrap}
   .c-k{color:#c084fc}.c-s{color:#86efac}.c-f{color:#7dd3fc}.c-m{color:#64748b}.c-p{color:var(--accent)}
 
+  /* photo */
+  .portrait{position:relative;justify-self:center;width:min(340px,80vw)}
+  .portrait .frame{position:relative;padding:5px;border-radius:24px;background:var(--grad);box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 80px rgba(56,189,248,.18)}
+  .portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:20px;background:#fff}
+  .chip{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:rgba(17,23,37,.92);border:1px solid var(--line);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.4);white-space:nowrap}
+  .chip small{display:block;font-weight:400;color:var(--muted);font-size:.72rem}
+  .chip.a{left:-38px;bottom:56px}
+  .chip.b{right:-30px;top:34px}
+  .chip .mono{color:var(--accent)}
+  @media(max-width:900px){.portrait{order:-1;width:min(240px,64vw)}.chip.a{left:-24px;bottom:24px}.chip.b{right:-24px;top:18px}}
+
   /* stats */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-20px;position:relative;z-index:2}
   @media(max-width:800px){.stats{grid-template-columns:repeat(2,1fr)}}
@@ -149,20 +160,10 @@
         <a class="btn ghost" href="Ajaykumar_Yadav_Resume.pdf" download>↓ Download resume</a>
       </div>
     </div>
-    <div class="term" aria-hidden="true">
-      <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
-<pre><span class="c-m"># checkout.feature</span>
-<span class="c-k">Feature:</span> Guest checkout
-  <span class="c-k">Scenario:</span> Pay with a saved card
-    <span class="c-k">Given</span> I open <span class="c-s">"/cart"</span>
-    <span class="c-k">When</span>  I click <span class="c-s">"Checkout"</span>
-    <span class="c-k">Then</span>  I see <span class="c-s">"Order confirmed"</span>
-
-<span class="c-p">$</span> npx bddgen && npx playwright test
-<span class="c-f">  chromium</span>  ✔ 48 passed
-<span class="c-f">  firefox </span>  ✔ 48 passed
-<span class="c-f">  webkit  </span>  ✔ 48 passed
-<span class="c-s">  144 passed (1.9m)</span></pre>
+    <div class="portrait">
+      <div class="frame"><img src="photo.jpg" alt="Portrait of Ajaykumar R. Yadav" width="413" height="516"></div>
+      <div class="chip b"><span class="mono">✔</span><div>144 passed<small>chromium · firefox · webkit</small></div></div>
+      <div class="chip a"><span class="mono">★</span><div>ISTQB Certified<small>13+ years in QA</small></div></div>
     </div>
   </div>
 </header>
