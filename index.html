@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajaykumar R. Yadav · Senior QA Automation Engineer</title>
+<meta name="description" content="Senior Software QA Engineer with 13 years in test automation and manual testing. Playwright, TypeScript, Appium, API testing and AI-assisted QA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0f17; --bg2:#111725; --card:#141b2b; --line:#232c40;
+    --text:#e6eaf2; --muted:#94a0b8; --accent:#22c55e; --accent2:#38bdf8;
+    --grad:linear-gradient(135deg,#22c55e 0%,#38bdf8 100%);
+    --radius:14px; --max:1100px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .mono{font-family:"JetBrains Mono",monospace}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,15,23,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
+  .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .links{display:flex;gap:28px;font-size:.92rem;color:var(--muted)}
+  .links a:hover{color:var(--text)}
+  @media(max-width:720px){.links{display:none}}
+
+  /* hero */
+  .hero{position:relative;padding:110px 0 90px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:640px;height:640px;background:radial-gradient(circle,rgba(56,189,248,.18),transparent 65%);pointer-events:none}
+  .hero::after{content:"";position:absolute;left:-200px;bottom:-300px;width:600px;height:600px;background:radial-gradient(circle,rgba(34,197,94,.14),transparent 65%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;position:relative;z-index:1}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);background:var(--bg2)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+  h1{font-size:clamp(2.4rem,5.5vw,3.8rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:22px 0 18px}
+  h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:560px}
+  .cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
+  .btn.primary{background:var(--grad);color:#06210f}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(34,197,94,.25)}
+  .btn.ghost{border:1px solid var(--line);background:var(--bg2)}
+  .btn.ghost:hover{border-color:var(--accent2)}
+
+  /* terminal card */
+  .term{background:#0d1220;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;font-size:.85rem}
+  .term-bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line);background:#111827}
+  .term-bar i{width:11px;height:11px;border-radius:50%;display:block}
+  .term pre{padding:18px 20px;line-height:1.75;color:#c8d1e3;white-space:pre-wrap}
+  .c-k{color:#c084fc}.c-s{color:#86efac}.c-f{color:#7dd3fc}.c-m{color:#64748b}.c-p{color:var(--accent)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-20px;position:relative;z-index:2}
+  @media(max-width:800px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .stat b{display:block;font-size:2.1rem;font-weight:800;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:.88rem}
+
+  /* sections */
+  section{padding:96px 0}
+  .eyebrow{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  h2{font-size:clamp(1.8rem,3.5vw,2.4rem);letter-spacing:-.03em;margin:8px 0 14px;font-weight:800}
+  .sub{color:var(--muted);max-width:640px;margin-bottom:44px}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:900px){.skills{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.skills{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.25s}
+  .card:hover{border-color:#34405c;transform:translateY(-3px)}
+  .card h3{font-size:1.05rem;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  .ico{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:rgba(56,189,248,.1);color:var(--accent2);font-size:1.05rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tag{font-size:.78rem;padding:5px 10px;border-radius:7px;background:var(--bg2);border:1px solid var(--line);color:#c3cbdb}
+
+  /* project */
+  .project{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  @media(max-width:900px){.project{grid-template-columns:1fr}}
+  .project .info{padding:40px}
+  .project .viz{background:radial-gradient(circle at 30% 20%,rgba(56,189,248,.15),transparent 60%),#0d1220;border-left:1px solid var(--line);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+  .badge{display:inline-block;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;background:rgba(34,197,94,.12);color:var(--accent);margin-bottom:14px}
+  .project h3{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:12px}
+  .project ul{list-style:none;margin:20px 0 26px}
+  .project li{padding-left:26px;position:relative;margin-bottom:10px;color:#c3cbdb;font-size:.95rem}
+  .project li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .flow{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;font-size:.88rem}
+  .flow .n{font-family:"JetBrains Mono",monospace;font-size:.75rem;color:var(--accent2);width:22px}
+  .flow .ok{margin-left:auto;color:var(--accent);font-family:"JetBrains Mono",monospace;font-size:.75rem}
+
+  /* timeline */
+  .timeline{position:relative;margin-left:8px}
+  .timeline::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2),var(--line))}
+  .job{position:relative;padding:0 0 46px 38px}
+  .job::before{content:"";position:absolute;left:-6px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+  .job-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;align-items:baseline}
+  .job h3{font-size:1.2rem}
+  .job .co{color:var(--accent2);font-weight:600}
+  .job .when{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--muted)}
+  .job ul{margin-top:12px;padding-left:18px;color:#c3cbdb}
+  .job li{margin-bottom:6px;font-size:.95rem}
+  .job li::marker{color:var(--accent)}
+
+  /* creds */
+  .creds{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:700px){.creds{grid-template-columns:1fr}}
+
+  /* contact */
+  .contact{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:64px 24px;position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,rgba(34,197,94,.14),transparent 60%);pointer-events:none}
+  .contact > *{position:relative}
+  .contact .cta{justify-content:center}
+  footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">ajay<span>.qa</span></a>
+    <div class="links">
+      <a href="#skills">Skills</a>
+      <a href="#project">Project</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span> Open to Senior QA / SDET roles</span>
+      <h1>Ajaykumar R. Yadav<br><span class="g">Senior QA Automation Engineer</span></h1>
+      <p class="lead">13 years of testing web, mobile and Windows applications. I build Playwright + TypeScript frameworks, and I use AI to generate, run and heal tests, with a person reviewing every change.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/ajaaykumaar/TestForge" target="_blank" rel="noopener">View TestForge →</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+<pre><span class="c-m"># checkout.feature</span>
+<span class="c-k">Feature:</span> Guest checkout
+  <span class="c-k">Scenario:</span> Pay with a saved card
+    <span class="c-k">Given</span> I open <span class="c-s">"/cart"</span>
+    <span class="c-k">When</span>  I click <span class="c-s">"Checkout"</span>
+    <span class="c-k">Then</span>  I see <span class="c-s">"Order confirmed"</span>
+
+<span class="c-p">$</span> npx bddgen && npx playwright test
+<span class="c-f">  chromium</span>  ✔ 48 passed
+<span class="c-f">  firefox </span>  ✔ 48 passed
+<span class="c-f">  webkit  </span>  ✔ 48 passed
+<span class="c-s">  144 passed (1.9m)</span></pre>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b>13+</b><span>Years in QA</span></div>
+    <div class="stat"><b>70%</b><span>Shorter regression cycles</span></div>
+    <div class="stat"><b>1,000+</b><span>Critical defects tracked to closure</span></div>
+    <div class="stat"><b>ISTQB</b><span>Certified Tester</span></div>
+  </div>
+</div>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">// toolkit</p>
+    <h2>Skills</h2>
+    <p class="sub">Automation, manual and AI-assisted testing across the whole QA life cycle.</p>
+    <div class="skills">
+      <div class="card reveal"><h3><span class="ico">⚙</span>Test Automation</h3><p class="sub" style="margin:0;font-size:.92rem">Framework design from the ground up.</p>
+        <div class="tags"><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">Cucumber BDD</span><span class="tag">Appium</span><span class="tag">TestRigor</span></div></div>
+      <div class="card reveal"><h3><span class="ico">✦</span>AI in Testing</h3><p class="sub" style="margin:0;font-size:.92rem">Generating, validating and healing tests with AI.</p>
+        <div class="tags"><span class="tag">Claude</span><span class="tag">MCP servers</span><span class="tag">Gemini</span><span class="tag">ChatGPT</span><span class="tag">Grok</span></div></div>
+      <div class="card reveal"><h3><span class="ico">◎</span>Testing Types</h3><p class="sub" style="margin:0;font-size:.92rem">Black-box to end-to-end.</p>
+        <div class="tags"><span class="tag">API</span><span class="tag">E2E</span><span class="tag">Regression</span><span class="tag">Functional</span><span class="tag">Cross-browser</span><span class="tag">Mobile</span><span class="tag">Usability</span></div></div>
+      <div class="card reveal"><h3><span class="ico">▤</span>Test Management</h3><p class="sub" style="margin:0;font-size:.92rem">Traceability from story to sign-off.</p>
+        <div class="tags"><span class="tag">JIRA</span><span class="tag">Zephyr</span><span class="tag">GitHub Projects</span><span class="tag">Defect triage</span></div></div>
+      <div class="card reveal"><h3><span class="ico">⇄</span>CI/CD &amp; Platforms</h3><p class="sub" style="margin:0;font-size:.92rem">Tests as a gate on every change.</p>
+        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">BrowserStack</span><span class="tag">Xcode Simulator</span><span class="tag">Android Emulator</span></div></div>
+      <div class="card reveal"><h3><span class="ico">◈</span>Process</h3><p class="sub" style="margin:0;font-size:.92rem">Agile teams, structured test planning.</p>
+        <div class="tags"><span class="tag">Agile / Scrum</span><span class="tag">STLC</span><span class="tag">Test planning</span><span class="tag">PRD → test cases</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="project" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <p class="eyebrow">// featured project</p>
+    <h2>Built from scratch</h2>
+    <p class="sub">A complete QA workspace that shows how I work: AI does the heavy lifting, and a person reviews, approves and signs off.</p>
+    <div class="project reveal">
+      <div class="info">
+        <span class="badge">Playwright · TypeScript · Appium · AI</span>
+        <h3>TestForge QA</h3>
+        <p style="color:var(--muted)">Generate test cases, validate them, run them as Cucumber scenarios on real browsers and devices, heal the ones that break, log bugs and sign off stories, all in one place.</p>
+        <ul>
+          <li>Playwright runs on Chromium, Firefox, WebKit, Chrome, Edge and emulated devices</li>
+          <li>Appium on Android and iOS, locally or on BrowserStack</li>
+          <li>AI test plans from PRD/BRD/FRD documents, plus locator healing</li>
+          <li>Imports stories from Jira and GitHub Issues, files bugs with evidence</li>
+          <li>Suites delivered as pull requests, gated by GitHub Actions</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/ajaaykumaar/TestForge" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+      <div class="viz">
+        <div class="flow"><span class="n">01</span>Requirements → test plan<span class="ok">AI</span></div>
+        <div class="flow"><span class="n">02</span>Test plan → Gherkin scenarios<span class="ok">AI</span></div>
+        <div class="flow"><span class="n">03</span>Validate against step library<span class="ok">✔ pass</span></div>
+        <div class="flow"><span class="n">04</span>Run on browsers &amp; devices<span class="ok">✔ pass</span></div>
+        <div class="flow"><span class="n">05</span>Heal broken locators<span class="ok">reviewed</span></div>
+        <div class="flow"><span class="n">06</span>Log defects, sign off release<span class="ok">✔ done</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow">// career</p>
+    <h2>Experience</h2>
+    <p class="sub">From manual testing in healthcare software to leading automation at a global product firm.</p>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="job-head"><h3>Senior Software QA Engineer · <span class="co">3Pillar Global</span></h3><span class="when">2023 — Present · Noida</span></div>
+        <ul>
+          <li>Designed a Playwright + TypeScript automation framework that cut regression cycles by 70%.</li>
+          <li>Introduced TestRigor so manual testers and business analysts could add plain-English E2E tests.</li>
+          <li>Introduced AI-driven test generation for complex mobile apps, with Appium and a custom MCP server.</li>
+          <li>Owned web and mobile testing, with cross-browser and cross-device coverage on BrowserStack.</li>
+          <li>Led defect triage and sprints in JIRA, linking defects to stories for full traceability.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="job-head"><h3>QA Consultant · <span class="co">Capgemini</span></h3><span class="when">2019 — 2023 · Mumbai</span></div>
+        <ul>
+          <li>Ran test plans for complex, data-driven web and mobile apps on iOS and Android.</li>
+          <li>Wrote and maintained thousands of functional, regression, API and usability test cases.</li>
+          <li>Tracked 1,000+ critical defects to resolution in JIRA with development teams.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="job-head"><h3>Quality Assurance Analyst · <span class="co">Vernost</span></h3><span class="when">2017 — 2018 · Mumbai</span></div>
+        <ul>
+          <li>Black-box and cross-browser testing of client-facing websites.</li>
+          <li>Wrote bug reports and test summary reports, and gave QA input in sprint planning.</li>
+        </ul>
+      </div>
+      <div class="job reveal" style="padding-bottom:0">
+        <div class="job-head"><h3>SME &amp; QA Engineer · <span class="co">eClinicalWorks</span></h3><span class="when">2013 — 2017 · Mumbai</span></div>
+        <ul>
+          <li>Tested Windows healthcare applications and the interoperability between them.</li>
+          <li>Cross-browser testing of client-facing web portals.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap creds">
+    <div class="card reveal"><p class="eyebrow">// education</p><h3 style="margin-top:10px">B.Sc. Information Technology</h3><p style="color:var(--muted)">University of Mumbai</p></div>
+    <div class="card reveal"><p class="eyebrow">// certification</p><h3 style="margin-top:10px">ISTQB Certified Tester</h3><p style="color:var(--muted)">International Software Testing Qualifications Board</p></div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <p class="eyebrow">// let's talk</p>
+      <h2>Need a QA engineer who builds?</h2>
+      <p class="sub" style="margin:0 auto 8px">Based in Mumbai, open to remote and hybrid roles.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ajay.ceocoo@gmail.com">✉ ajay.ceocoo@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/ajaykumar-yadav-4784b122" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/ajaaykumaar" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Ajaykumar R. Yadav · Built by hand, tested like production.</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
