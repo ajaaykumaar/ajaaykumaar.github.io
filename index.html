@@ -57,7 +57,7 @@
   @keyframes drift{to{transform:translate(60px,40px) scale(1.15)}}
   .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
   @media(max-width:920px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
-  .id{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+  .id{display:flex;align-items:center;gap:16px;margin:4px 0 20px}
   .avatar{position:relative;width:92px;height:92px;flex:none}
   .avatar::before{content:"";position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(from 0deg,#22c55e,#38bdf8,#a78bfa,#22c55e);animation:spin 6s linear infinite}
   .avatar img{position:relative;display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;border:3px solid var(--bg);background:#fff}
@@ -97,18 +97,20 @@
   .cp.hit{color:#06210f;background:var(--accent);border-color:var(--accent);animation:pop .4s}
   @keyframes pop{50%{transform:translateX(-50%) scale(1.2)}}
   @media(max-width:600px){.cp{font-size:.6rem;padding:2px 5px}}
-  .walker{position:absolute;bottom:0;left:0;width:44px;animation:walkx 18s linear infinite alternate;z-index:2}
+  .walker{position:absolute;bottom:0;left:0;width:44px;animation:walkx 34s linear infinite alternate;z-index:2}
   @keyframes walkx{from{left:0}to{left:calc(100% - 44px)}}
-  .walker .face{animation:face 36s steps(1,end) infinite}
+  .walker .face{animation:face 68s steps(1,end) infinite}
   @keyframes face{0%{transform:none}50%{transform:scaleX(-1)}}
   .bubble{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);white-space:nowrap;font:600 .72rem Inter,sans-serif;background:var(--text);color:var(--bg);padding:4px 9px;border-radius:8px}
   .bubble::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:var(--text)}
   .toon{display:block;overflow:visible}
-  .toon .leg,.toon .arm{transform-box:fill-box;transform-origin:50% 0;animation:swing .45s ease-in-out infinite alternate}
-  .toon .l2,.toon .a1{animation-delay:-.45s}
-  .toon .bob{animation:bob .225s ease-in-out infinite alternate}
+  .toon .leg,.toon .arm{transform-box:fill-box;transform-origin:50% 0;animation:swing .65s ease-in-out infinite alternate}
+  .toon .l2,.toon .a1{animation-delay:-.65s}
+  .toon .bob{animation:bob .325s ease-in-out infinite alternate}
   .toon .eye{transform-box:fill-box;transform-origin:center;animation:eyeblink 4s infinite}
   .toon.idle .leg,.toon.idle .arm,.toon.idle .bob{animation-play-state:paused}
+  .toon.scoop .net{animation:scoop .45s ease-out}
+  @keyframes scoop{0%{transform:rotate(-45deg)}60%{transform:rotate(35deg)}100%{transform:rotate(0)}}
   @keyframes swing{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
   @keyframes bob{to{transform:translateY(-1.5px)}}
   @keyframes eyeblink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
@@ -118,7 +120,7 @@
   .bug .lg.b{animation-delay:-.18s}
   @keyframes wig{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
   .bug.got{pointer-events:none}
-  .bug.got svg{transform:scale(0) rotate(180deg)!important}
+  .bug.got svg{transform:scale(0)!important;transition:transform .15s ease-in}
   .bug .ok{position:absolute;inset:0;display:grid;place-items:center;color:var(--accent);font-weight:800;opacity:0}
   .bug.got .ok{animation:okpop .7s forwards}
   @keyframes okpop{30%{opacity:1;transform:scale(1.6)}100%{opacity:0;transform:translateY(-26px)}}
@@ -254,7 +256,7 @@
         <g class="arm a1"><line x1="12" y1="27" x2="8" y2="37" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/></g>
         <rect x="11" y="24" width="20" height="17" rx="6" fill="#38bdf8"/>
         <path d="M16 32.5l3 3 6-6" fill="none" stroke="#06210f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <g class="arm a2"><line x1="30" y1="27" x2="35" y2="36" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/><circle cx="37" cy="39" r="3.6" fill="rgba(125,211,252,.2)" stroke="#e6eaf2" stroke-width="1.6"/></g>
+        <g class="arm a2 net"><line x1="30" y1="27" x2="34" y2="35" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/><line x1="34" y1="35" x2="39" y2="45" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><ellipse cx="42" cy="49" rx="5.5" ry="4.2" fill="rgba(125,211,252,.18)" stroke="#e6eaf2" stroke-width="1.5"/><path d="M37.5 49h9M42 45v8M39 46.5l6 5M45 46.5l-6 5" stroke="#e6eaf2" stroke-width=".7"/></g>
       </g>
     </g>
     <g id="bugshape">
@@ -288,11 +290,11 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
+        <h1>Ajaykumar R. Yadav<br><span class="g">Senior QA Automation Engineer</span></h1>
         <div class="id">
           <div class="avatar"><img src="photo.jpg" alt="Portrait of Ajaykumar R. Yadav" width="92" height="92"><span class="live" title="Open to work"></span></div>
           <div><span class="pill">Open to Senior QA / SDET roles</span><p class="name">Mumbai, India <small>· remote or hybrid</small></p></div>
         </div>
-        <h1>Ajaykumar R. Yadav<br><span class="g">Senior QA Automation Engineer</span></h1>
         <span class="typer"><span id="typed"></span><span class="caret" aria-hidden="true"></span></span>
         <p class="lead">13 years of testing web, mobile and Windows applications. I build Playwright + TypeScript frameworks, and I use AI to generate, run and heal tests, with a person reviewing every change.</p>
         <div class="cta">
@@ -457,6 +459,8 @@
 <script>
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* draw the robot inline so its parts can animate */
+  document.querySelectorAll('svg.toon').forEach((t) => { t.innerHTML = document.getElementById('toon').innerHTML; });
   const $ = (s) => document.querySelector(s);
   $('#y').textContent = new Date().getFullYear();
 
@@ -527,7 +531,7 @@
   function spawn() {
     found = 0; bugs.length = 0;
     hunt.classList.remove('done');
-    hunt.innerHTML = '<span aria-hidden="true">🐞</span> Bugs logged <b id="huntN">0</b>/3 <span class="mono" style="font-size:.72rem">· click the bugs</span>';
+    hunt.innerHTML = '<span aria-hidden="true">🐞</span> Bugs logged <b id="huntN">0</b>/3 <span class="mono" style="font-size:.72rem">· click them, or let the robot net them</span>';
     for (let i = 0; i < 3; i++) {
       const el = document.createElement('button');
       el.type = 'button'; el.className = 'bug'; el.setAttribute('aria-label', 'Bug ' + (i + 1) + '. Click to log it.');
@@ -548,14 +552,16 @@
           if (!this.dead) this.svg.style.transform = `rotate(${this.v > 0 ? 90 : -90}deg)`;
         },
       };
-      el.addEventListener('click', () => {
+      b.catch = (byNet) => {
         if (b.dead) return;
         b.dead = true; el.classList.add('got'); found++;
         $('#huntN') && ($('#huntN').textContent = found);
-        bubble.textContent = `BUG-00${found} logged ✓`;
+        bubble.textContent = byNet ? `Caught BUG-00${found} in the net!` : `BUG-00${found} logged ✓`;
+        if (byNet) { const t = walker.querySelector('.toon'); t.classList.remove('scoop'); void t.getBBox(); t.classList.add('scoop'); }
         setTimeout(() => el.remove(), 800);
-        if (found === 3) { hunt.classList.add('done'); hunt.textContent = '✓ All 3 bugs logged. Clean build!'; setTimeout(spawn, 9000); }
-      });
+        if (found === 3) { hunt.classList.add('done'); hunt.textContent = '✓ All 3 bugs caught. Clean build!'; setTimeout(spawn, 9000); }
+      };
+      el.addEventListener('click', () => b.catch(false));
       bugs.push(b);
     }
   }
@@ -572,7 +578,8 @@
     }
     lastX = x;
     if (dir === 1) for (const c of cps) if (!c.classList.contains('hit') && x >= c.offsetLeft) { c.classList.add('hit'); bubble.textContent = said[c.textContent]; }
-    bugs.forEach((b) => b.move());
+    const netX = x + dir * 20;
+    bugs.forEach((b) => { b.move(); if (!b.dead && Math.abs(b.x + 15 - netX) < 12) b.catch(true); });
     requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);
